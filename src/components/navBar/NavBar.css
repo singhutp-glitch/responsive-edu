@@ -22,3 +22,8 @@ nav ul li{
     margin: 4px 20px;
     font-size: 16px;
 }
+
+.dark-nav{
+    background-color: darkblue;
+    transition: 0.4s;
+}

@@ -3,6 +3,9 @@ import NavBar from "./components/navBar/NavBar.jsx";
 import Hero from "./components/Hero/Hero.jsx";
 import Programs from "./components/Programs/programs.jsx";
 import Title from "./components/Title/Title.jsx";
+import About from "./components/About/About.jsx";
+import Campus from "./components/Campus/Campus.jsx";
+import Testimonials from "./components/Testimonials/Testimonials.jsx";
 const App=()=>{
 
   return (
@@ -12,6 +15,11 @@ const App=()=>{
       <div className="container">
         <Title subTitle='our programs' title="what we offer" />
         <Programs/>
+        <About/>
+        <Title subTitle='gallery' title='campus photos'/>
+        <Campus/>
+        <Title subTitle='testimonials' title='what students say'/>
+        <Testimonials />
       </div>
     </div>
   )

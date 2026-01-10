@@ -1,0 +1,47 @@
+.about{
+    margin: 60px auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width:90%;
+}
+
+.leftAbout{
+    flex-basis: 40%;
+    position: relative;
+}
+
+.rightAbout{
+    flex-basis: 56%;
+}
+
+.about-img{
+    width: 100%;
+    border-radius: 10px
+}
+
+.play-icon{
+    width:16%;
+    position: absolute;
+    top: 50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+}
+
+.about h3{
+    font-size: 16px;
+    font-weight: 600;
+    color:black;
+}
+
+.about h2{
+    font-size: 32px;
+    margin:10px 0px;
+    max-width: 400px;
+    color:black;
+}
+
+.about p{
+    color:black;
+    margin-bottom: 15px;
+}
