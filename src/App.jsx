@@ -6,6 +6,8 @@ import Title from "./components/Title/Title.jsx";
 import About from "./components/About/About.jsx";
 import Campus from "./components/Campus/Campus.jsx";
 import Testimonials from "./components/Testimonials/Testimonials.jsx";
+import Contact from "./components/Contact/Contact.jsx";
+import Footer from "./components/Footer/Footer.jsx";
 const App=()=>{
 
   return (
@@ -20,6 +22,9 @@ const App=()=>{
         <Campus/>
         <Title subTitle='testimonials' title='what students say'/>
         <Testimonials />
+        <Title subTitle='contact us' title='get in touch'/>
+        <Contact/>
+        <Footer/>
       </div>
     </div>
   )
