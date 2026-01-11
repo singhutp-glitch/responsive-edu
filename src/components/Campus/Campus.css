@@ -20,3 +20,18 @@
     background-color: navy;
     color:white;
 }
+
+
+/* <----------media query----------> */
+
+@media (max-width:850px) {
+    .gallery img{
+        flex-basis: 48%;
+        margin-bottom:24px;
+    }
+    .gallery{
+        flex-wrap: wrap;
+    }
+    
+}
+

@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useState } from "react";
 import NavBar from "./components/navBar/NavBar.jsx";
 import Hero from "./components/Hero/Hero.jsx";
 import Programs from "./components/Programs/programs.jsx";
@@ -8,7 +8,9 @@ import Campus from "./components/Campus/Campus.jsx";
 import Testimonials from "./components/Testimonials/Testimonials.jsx";
 import Contact from "./components/Contact/Contact.jsx";
 import Footer from "./components/Footer/Footer.jsx";
+import VideoPlayer from "./components/VideoPlayer/VideoPlayer.jsx";
 const App=()=>{
+  const [playerVisibility,setPlayerVisibility]=useState(false);
 
   return (
     <div>
@@ -17,7 +19,7 @@ const App=()=>{
       <div className="container">
         <Title subTitle='our programs' title="what we offer" />
         <Programs/>
-        <About/>
+        <About setPlayerVisibility={setPlayerVisibility}/>
         <Title subTitle='gallery' title='campus photos'/>
         <Campus/>
         <Title subTitle='testimonials' title='what students say'/>
@@ -26,6 +28,7 @@ const App=()=>{
         <Contact/>
         <Footer/>
       </div>
+      <VideoPlayer playerVisibility={playerVisibility} setPlayerVisibility={setPlayerVisibility}/>
     </div>
   )
 };

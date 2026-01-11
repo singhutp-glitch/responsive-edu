@@ -26,6 +26,7 @@
     top: 50%;
     left:50%;
     transform:translate(-50%,-50%);
+    cursor: pointer;
 }
 
 .about h3{
@@ -45,3 +46,22 @@
     color:black;
     margin-bottom: 15px;
 }
+
+
+/* <----------media query----------> */
+
+@media (max-width:850px) {
+    .about{
+        flex-direction: column;
+    }
+    .leftAbout{
+        flex-basis: 100%;
+        margin:20px;
+        order:2
+    }
+    .rightAbout{
+        flex-basis: 100%;
+    }
+    
+}
+

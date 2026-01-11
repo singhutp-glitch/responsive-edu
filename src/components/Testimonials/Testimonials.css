@@ -60,3 +60,39 @@
     margin-bottom: 20px;
     font-size: 15px;
 }
+
+/* <----------media query----------> */
+
+@media (max-width:800px) {
+    .testimonials{
+        padding:0 40px;
+    }
+    .next-arrow,.back-arrow{
+        width: 35px;
+        padding: 10px;
+    }
+    .testimonials ul li{
+        padding: 10px;
+    }
+    .slide{
+        padding: 10px;
+    }
+    .slide img{
+        width: 50px;
+        border-width: 3px;
+    }
+}
+
+@media(max-width:600px){
+    .user-info{
+        display: block;
+        margin-bottom: 10px;
+        font-size: 12px;
+    }
+    .user-info h3{
+        font-size: 16px;
+    }
+    .user-info p{
+        font-size: 12px;
+    }
+}

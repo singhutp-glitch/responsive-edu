@@ -2,13 +2,15 @@ import React from "react";
 import './About.css'
 import aboutImg from '../../assets/about.png'
 import playicon from '../../assets/play-icon.png'
-const About=()=>{
+const About=({setPlayerVisibility})=>{
 
     return (
         <div className="about">
             <div className="leftAbout">
                 <img src={aboutImg} alt="" className="about-img" />
-                <img src={playicon} alt="" className="play-icon" />
+                <img src={playicon} alt="" className="play-icon" onClick={()=>{
+                    setPlayerVisibility(true);
+                }}/>
             </div>
             <div className="rightAbout">
                 <h3>ABOUT UNIVERSITY</h3>

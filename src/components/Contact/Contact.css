@@ -53,3 +53,16 @@
     border-radius: 10px;
     resize:none;
 }
+
+/* <----------media query----------> */
+
+@media (max-width:850px) {
+  .contact{
+    display: block;
+  }
+  .contact-col{
+    padding: 20px;
+  }
+    
+}
+

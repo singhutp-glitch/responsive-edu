@@ -25,3 +25,27 @@
     line-height: 1.4;
 }
 
+
+/* <----------media query----------> */
+
+@media (max-width:850px) {
+    .hero-text h1{
+        font-size: 40px;
+    }
+    
+}
+
+@media (max-width:650px) {
+    .hero-text h1{
+        font-size: 30px;
+        max-width: 400px;
+        margin: auto;
+    }
+
+    .hero-text p{
+        font-size: 12px;
+        margin: 15px 0 30px;
+    }
+    
+}
+

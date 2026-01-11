@@ -5,7 +5,7 @@ const Footer=()=>{
 
     return (
         <div className="footer">
-            <p>Edusity 2024. All rights reserved</p>
+            <p>© 2024 Edusity. All rights reserved.</p>
             <ul>
                 <li>Terms of Service</li>
                 <li>Privacy Policy</li>
