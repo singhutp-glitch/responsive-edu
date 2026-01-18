@@ -84,7 +84,7 @@
 }
 
 @media(max-width:600px){
-    .user-info{
+    /* .user-info{
         display: block;
         margin-bottom: 10px;
         font-size: 12px;
@@ -94,5 +94,10 @@
     }
     .user-info p{
         font-size: 12px;
+    } */
+
+    .slider ul{
+        width:400%;
     }
+
 }

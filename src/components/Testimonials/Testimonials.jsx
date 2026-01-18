@@ -1,4 +1,4 @@
-import React, { useRef } from "react";
+import React, { useEffect, useRef } from "react";
 import './Testimonials.css'
 import nextIcon from '../../assets/next-icon.png'
 import backIcon from '../../assets/back-icon.png'
@@ -8,21 +8,41 @@ import user3 from '../../assets/user-3.png'
 import user4 from '../../assets/user-4.png'
 const Testimonials=()=>{
     const slider = useRef();
-    let tx=0;
-    const slideForward=()=>{
-        if(tx>-50)
-        {
-            tx-=25;
-        }
-        slider.current.style.transform=`translateX(${tx}%)`;
-    };
+    let transformX=0;
+    let isMobile = window.matchMedia("(max-width: 600px)").matches;
+    let maxTx= isMobile? -75:-50;
 
-    const slideBackward=()=>{
-     if(tx<0)
+    useEffect(()=>{
+        const media = window.matchMedia("(max-width: 600px)");
+        const onMediaChange=()=>{
+            isMobile = media.matches;
+            maxTx= isMobile? -75:-50;
+            if(transformX<maxTx)
+            {
+                transformX=maxTx;
+                slider.current.style.transform=`translateX(${transformX}%)`
+            }
+        };
+        media.addEventListener('change',onMediaChange)
+
+        return ()=>{media.removeEventListener('change',onMediaChange);
+        };
+    },[]);
+
+
+    const slideForward=()=>{
+        if(transformX>maxTx)
         {
-            tx+=25;
+            transformX-=25;
         }
-        slider.current.style.transform=`translateX(${tx}%)`;
+        slider.current.style.transform=`translateX(${transformX}%)`;
+    };
+    const slideBackward=()=>{
+     if(transformX<0)
+        {
+            transformX+=25;
+        }
+        slider.current.style.transform=`translateX(${transformX}%)`;
    
     };
     
