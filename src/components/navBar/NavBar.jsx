@@ -6,6 +6,7 @@ import menuIcon from '../../assets/menu-icon.png';
 
 const NavBar=()=>{
     const [sticky,setSticky]=useState(false);
+    const [mobileMenu,setMobileMenu]= useState(false);
 
     useEffect(()=>{
         window.addEventListener('scroll',()=>{
@@ -13,7 +14,11 @@ const NavBar=()=>{
         })
     },[])
 
-    const [mobileMenu,setMobileMenu]= useState(false);
+    useEffect(() => {
+        document.body.style.overflow = mobileMenu ? "hidden" : "";
+    }, [mobileMenu]);
+
+
     const toggleMenu=()=>{
         mobileMenu ? setMobileMenu(false) : setMobileMenu(true);
     }
