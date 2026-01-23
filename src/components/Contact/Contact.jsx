@@ -7,7 +7,7 @@ import locationIcon from '../../assets/location-icon.png'
 import whiteArrow from '../../assets/white-arrow.png'
 const Contact=()=>{
 
-    return (<div className="contact">
+    return (<div className="contact" id='contact'>
         <div className="contact-col">
             <h3>Send us message <img src={msgIcon} alt="" /></h3>
             <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Incidunt qui dicta aperiam ut neque minima vel voluptatem tempore maxime. Exercitationem temporibus fugit quam eum omnis hic laudantium. Fugiat blanditiis quam corporis numquam at aut.</p>

@@ -38,7 +38,7 @@ const NavBar=()=>{
                     <li><Link to='about' smooth={false} offset={-120} duration={500}>About</Link></li>
                     <li><Link to='campus' smooth={false} offset={-260} duration={500}>Campus</Link></li>
                     <li><Link to='testimonials' smooth={false} offset={-260} duration={500}>Testimonials</Link></li>
-                    <li><Link to='contact' smooth={false} offset={0} duration={500} className="btn">Contact</Link></li>
+                    <li><a href='#contact' className="btn">Contact</a></li>
                 </ul>
                 <img src={menuIcon} alt="" className="menu-icon" onClick={toggleMenu} />
             </nav>
