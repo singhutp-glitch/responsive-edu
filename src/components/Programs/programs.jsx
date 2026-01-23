@@ -1,8 +1,8 @@
 import React from "react";
 import './programs.css'
-import program1 from '../../assets/program-1.png';
-import program2 from '../../assets/program-2.png'
-import program3 from '../../assets/program-3.png'
+import program1 from '../../assets/program-1.avif';
+import program2 from '../../assets/program-2.avif'
+import program3 from '../../assets/program-3.avif'
 import programIcon1 from '../../assets/program-icon-1.png'
 import programIcon2 from '../../assets/program-icon-2.png'
 import programIcon3 from '../../assets/program-icon-3.png'
