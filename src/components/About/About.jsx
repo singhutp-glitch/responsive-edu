@@ -5,7 +5,7 @@ import playicon from '../../assets/play-icon.png'
 const About=({setPlayerVisibility})=>{
 
     return (
-        <div className="about">
+        <div className="about" id='about'>
             <div className="leftAbout">
                 <img src={aboutImg} alt="" className="about-img" />
                 <img src={playicon} alt="" className="play-icon" onClick={()=>{

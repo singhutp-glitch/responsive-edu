@@ -48,7 +48,7 @@ const Testimonials=()=>{
     
 
     return (
-        <div className="testimonials">
+        <div className="testimonials" id='testimonials'>
             <img src={nextIcon} alt="" className="next-arrow" onClick={slideForward} />
             <img src={backIcon} alt="" className="back-arrow" onClick={slideBackward}/>
         
